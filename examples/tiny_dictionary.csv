@@ -1,0 +1,6 @@
+字段名,标准名,单位,数据类型,最小值,最大值,允许值,缺失值,检出限,是否主键
+sample_id,样品编号,,id,,,,,,是
+group,处理组,,category,,,对照;A;B;C;D,,,
+measure_date,测定日期,,date,,,,,,,
+conc_mgL,浓度,mg/L,numeric,0,100,,-999;-9999,0.01,
+count,计数,次,integer,0,1000,,,,,

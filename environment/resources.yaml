@@ -1,0 +1,23 @@
+schema_version: "1.0"
+runtime:
+  language: python
+  python: ">=3.10"
+  network_required: false
+dependencies:
+  pandas: "2.2.3"
+  numpy: "1.26.4"
+  openpyxl: "3.1.5"
+  xlrd: "2.0.2"
+  chardet: "7.8.0"
+  PyYAML: "6.0.3"
+supported_inputs:
+  - .csv
+  - .tsv
+  - .txt
+  - .xlsx
+  - .xls
+  - .json
+output_encoding: utf-8-sig
+notes:
+  - "Runtime input files may be binary Office documents; the submitted Skill package itself contains text resources only."
+  - "No external API, token, database service or network model call is required by clean_kit.py."

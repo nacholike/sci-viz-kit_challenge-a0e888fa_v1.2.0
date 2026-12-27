@@ -1,0 +1,30 @@
+{
+  "case_id": "tiny-synthetic-example",
+  "rename_columns": true,
+  "normalize_text": true,
+  "dedupe": {
+    "enabled": true,
+    "keys": ["sample_id"],
+    "exact_rows": true,
+    "policy": "keep_first",
+    "same_key_conflict": "keep_all_flag"
+  },
+  "outliers": {
+    "statistical": false,
+    "iqr_multiplier": 1.5
+  },
+  "invalid_numeric_action": "flag_only",
+  "invalid_category_action": "flag_only",
+  "dayfirst": false,
+  "unit_conversions": [],
+  "tables": {
+    "tiny_dirty_aggregate.csv": {
+      "primary_key": ["sample_id"],
+      "fields": {
+        "conc_mgL": {
+          "target_unit": "mg/L"
+        }
+      }
+    }
+  }
+}
